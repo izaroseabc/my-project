@@ -1,0 +1,21 @@
+$bg: #00ff88;
+
+body {
+  background: $bg;
+  font-family: Arial;
+}
+
+.bar {
+  width: 150px;
+  height: 12px;
+  background: #555;
+  border-radius: 6px;
+
+  .fill {
+    height: 100%;
+    background: #00ff88;
+    width: 100%;
+    border-radius: 6px;
+    transition: width 0.3s;
+  }
+}
